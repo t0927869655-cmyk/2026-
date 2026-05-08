@@ -1,0 +1,23 @@
+{
+  "name": "2026粽情粽意",
+  "short_name": "粽情粽意",
+  "description": "傳統美味・真材實料・幸福好滋味",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4EBD9",
+  "theme_color": "#4A3B32",
+  "icons": [
+    {
+      "src": "燒肉粽分析圖.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "燒肉粽分析圖.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
